@@ -1,0 +1,25 @@
+# ============================================================
+# Multi-Agent Research System
+# Python 3.10+
+# ============================================================
+
+# Core LangChain
+langchain>=1.2,<2.0
+langchain-core>=1.5,<2.0
+
+# Gemini
+langchain-google-genai>=4.3,<5.0
+
+# Web search
+tavily-python>=0.7,<1.0
+
+# Web scraping
+beautifulsoup4>=4.13,<5.0
+requests>=2.32,<3.0
+
+# Environment variables
+python-dotenv>=1.1,<2.0
+
+# FastAPI
+fastapi>=0.116,<1.0
+uvicorn[standard]>=0.35,<1.0
